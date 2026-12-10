@@ -1,20 +1,20 @@
-# Cine-House
-Site web de cin√©ma r√©alis√© dans le cadre d'un projet scolaire 
+# Cine House
+Site web de cin√©ma r√©alis√© dans le cadre d'un projet scolaire
 
 ## Organisation du projet
 
 - main : version stable du projet.
-- develop : branche principale de dÈveloppement.
-- feature/homepage : dÈveloppement de la page d'accueil.
-- feature/search : dÈveloppement de la recherche.
-- feature/movie : dÈveloppement des pages de films.
-- feature/responsive : adaptation aux diffÈrents Ècrans.
+- develop : branche principale de d√©veloppement.
+- feature/homepage : d√©veloppement de la page d'accueil.
+- feature/search : d√©veloppement de la recherche.
+- feature/movie : d√©veloppement des pages de films.
+- feature/responsive : adaptation aux diff√©rents √©crans.
 
 ## Workflow Git
 
-1. CrÈer une branche feature depuis develop.
+1. Cr√©er une branche feature depuis develop.
 2. Effectuer les modifications.
 3. Enregistrer les modifications avec un commit.
 4. Envoyer la branche sur GitHub.
-5. CrÈer une Pull Request vers develop.
+5. Cr√©er une Pull Request vers develop.
 6. Fusionner develop dans main lorsque la version est stable.
