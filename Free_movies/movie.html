@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Viewport" content="width=device-width, initial-scale=1">
+        <title>Détails du film - FreeMovies</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Aller au contenu</a>
+        <header class="site-header">
+            <div class="logo">
+                🎬 <a href="index.html" class="log">Free <span>Movies</span></a>
+            </div>
+            <nav class="onglets">
+                <a href="index.html">Accueil</a>
+                <a href="search.html" class="Active">Recherche</a>
+                <a href="confidentialite.html">Politiques de confidentialité</a>
+            </nav>
+        </header>
+
+         <!-- CONTENEUR DES FILMS -->
+        <main id="main">
+            <p><a href="javascript:history.back()">Retour</a></p>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+            <article id="movie-details" class="movie"></article>
+        </main>
+
+         <!-- Footer -->
+        <footer class="site-footer">
+            <p>&copy; 2026 Free Movies. Tous droits réservés.</p>
+            <div>
+                <a href="https://www.omdbapi.com/">OMDb</a>
+            </div>           
+            <div>
+                <a href="confidentialite.html">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="contact.html">Contactez nous</a>
+            </div>
+        </footer>
+        <script type="module" src="js/movie.js"></script>
+    </body>
+</html>

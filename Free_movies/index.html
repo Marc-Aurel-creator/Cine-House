@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Viewport" content="width=device-width, initial-scale=1">
+        <title>Accueil - Free Movies</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Aller au contenu</a>
+        <header class="site-header">
+            <div class="logo">
+                🎬 <a href="index.html" class="log">Free <span>Movies</span></a>
+            </div>
+            <nav class="onglets">
+                <a href="index.html" class="Active">Accueil</a>
+                <a href="search.html">Recherche</a>
+                <a href="confidentialite.html">Politiques de confidentialité</a>
+            </nav>
+        </header>
+
+        <!-- SECTION carousel -->
+
+    <section class="carousel">
+
+        <div class="carousel-content">
+            <p>À LA UNE</p>
+            <h1 id="carousel-title">Spider-Man</h1>
+            <p id="carousel-description">
+                Découvrez les nouveautés du moment.
+            </p>
+            <a href="#" id="carousel-link">Découvrir →</a>
+        </div>
+
+        <button id="prev-btn">❮</button>
+        <button id="next-btn">❯</button>
+
+        <div class="carousel-dots" id="carousel-dots"></div>
+
+    </section>
+
+         <!-- FILMS EN TENDANCES -->
+        <main class="movies-container" id="main">
+            <h1>Films en tendance</h1>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+            <section id="movie-list" class="grid" aria-label="Films en tendance"></section>
+            <button id="load-more" class="btn" type="button">Charger plus de films</button>
+        </main>
+
+         <!-- FOOTER -->
+        <footer class="site-footer">
+            <p>&copy; 2026 Free Movies. Tous droits réservés.</p>
+            <div>
+                <a href="https://www.omdbapi.com/">OMDb</a>
+            </div>           
+            <div>
+                <a href="confidentialite.html">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="contact.html">Contactez nous</a>
+            </div>
+        </footer>
+        <script type="module" src="js/index.js"></script>
+    </body>
+</html>

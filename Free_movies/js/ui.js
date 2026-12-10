@@ -1,0 +1,8 @@
+import { isAvailable } from "./utils.js";
+const PLACEHOLDER = "data:image/svg+xml;utf8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+    <rect width="300" height="450" fill="#2a2d3a"/>
+    <text x="150" y="230" fill="#aab0c4" font-size="22" text-anchor="middle" font-family="sans-serif">Pas d'affiche</text></svg>`);
+ export const posterUrl = (p) => (isAvailable(p) ? p : PLACEHOLDER);
+ export const movieLink = (id) => `movie.html?id=${encodeURIComponent(id)}`;
+ export function setStatus(el, message, isError = false) { el.textContent = message; el.classList.toggle("status--error" , isError);}
+ export function createMovieCard(movie, { withPlot = false } = {}) {const card = document.createElement("article");card.className = "card";const img = document.createElement("img");img.className = "card__poster"; img.src = posterUrl(movie.Poster); img.alt =`Affiche du film ${movie.Title}`; img.loading = "lazy"; img.width = 300; img.height = 450; const title = document.createElement("h3"); title.className = "card__title"; title.textContent = movie.Title; card.append(img, title); if (withPlot && isAvailable(movie.Plot)) { const plot = document.createElement("p"); plot.className = "card__plot";plot.textContent = movie.Plot;card.append(plot);}const link = document.createElement("a");link.className = "btn btn--small";link.href = movieLink(movie.imdbID);link.textContent = "En savoir plus";link.setAttribute("aria-label", `En savoir plus sur ${movie.Title}`);card.append(link);return card;}

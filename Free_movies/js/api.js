@@ -1,0 +1,4 @@
+import { API_KEY , API_URL } from "./config.js";
+async function request(params, signal) {const url = new URL(API_URL);url.search = new URLSearchParams({ apikey: API_KEY, ...params});const response = await fetch(url, { signal }); if (!response.ok) throw new Error(`Error HTTP ${response.status}`); return response.json();}
+export async function getMovieById(id, plot = "short", signal) {const data = await request({ i: id, plot }, signal); if (data.Response === "False") throw new Error(data.Error);return data;}
+export async function searchMovies(query, page = 1, signal) {const data = await request({ s: query, type: "movie", page }, signal);if (data.Response === "False") return { movies: [], total: 0, error: data.Error }; return { movies: data.Search, total: Number(data.totalResults), error: null };}

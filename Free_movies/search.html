@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="Viewport" content="width=device-width, initial-scale=1">
+        <title>Recherche - FreeMovies</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Aller au contenu</a>
+        <header class="site-header">
+            <div class="logo">
+                🎬 <a href="index.html" class="log">Free <span>Movies</span></a>
+            </div>
+            <nav class="onglets">
+                <a href="index.html">Accueil</a>
+                <a href="search.html" class="Active">Recherche</a>
+                <a href="confidentialite.html">Politiques de confidentialité</a>
+            </nav>
+        </header>
+
+         <!-- RECHERCHER DANS LE CONTENEUR -->
+        <main id="main">
+            <h1>Rechercher un film</h1>
+            <form id="search-form" class="search-form" role="search">
+                <label for="search-input">Titre du film (de préférence en anglais)</label>
+                <input id="search-input" type="search" autocomplete="off" placeholder="Ex : Guardians of the Galaxy">
+            </form>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+            <section id="results" class="grid" aria-label="Résultats"></section>
+            <button id="load-more" class="btn" type="button" hidden>Charger plus de résultats</button>
+        </main>
+
+         <!-- FOOTER -->
+        <footer class="site-footer">
+            <p>&copy; 2026 Free Movies. Tous droits réservés.</p>
+            <div>
+                <a href="https://www.omdbapi.com/">OMDb</a>
+            </div>           
+            <div>
+                <a href="confidentialite.html">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="contact.html">Contactez nous</a>
+            </div>
+        </footer>
+        <script type="module" src="js/search.js"></script>
+    </body>
+</html>
